@@ -1,0 +1,33 @@
+// 6 epochs for training
+
+🎯 Fine-tuned model accuracy: 0.818
+
+Per-class metrics (fine-tuned model):
+                        precision    recall  f1-score   support
+
+recommendation_request       0.64      1.00      0.78         9
+   discussion_analysis       0.83      0.62      0.71         8
+     news_announcement       1.00      1.00      1.00         8
+         help_question       1.00      0.62      0.77         8
+
+              accuracy                           0.82        33
+             macro avg       0.87      0.81      0.82        33
+          weighted avg       0.86      0.82      0.82        33
+
+
+
+// 9 epochs
+
+🎯 Fine-tuned model accuracy: 0.879
+
+Per-class metrics (fine-tuned model):
+                        precision    recall  f1-score   support
+
+recommendation_request       0.75      1.00      0.86         9
+   discussion_analysis       1.00      0.62      0.77         8
+     news_announcement       1.00      1.00      1.00         8
+         help_question       0.88      0.88      0.88         8
+
+              accuracy                           0.88        33
+             macro avg       0.91      0.88      0.88        33
+          weighted avg       0.90      0.88      0.87        33
